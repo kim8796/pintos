@@ -28,3 +28,8 @@ core
 
 # macOS
 .DS_Store
+
+# 로컬 문서 생성 캐시
+docs/pintos-kaist-ko/.source-cache/
+docs/pintos-kaist-ko/.translation-cache.json
+scripts/__pycache__/
